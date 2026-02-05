@@ -1,0 +1,56 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments and local env files
+venv/
+env/
+.venv/
+.env
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets / credentials
+client_secret.json
+token.pickle
+credentials.json
+*.pem
+*.key
+
+# Local config (keep templates in repo instead)
+config.py
+local_settings.py
+
+# Large model/cache and generated media
+ai_models_cache/
+output_videos/
+models--*/
+*.safetensors
+*.ckpt
+
+# Databases
+*.sqlite3
+*.db
+
+# Misc
+*.csv
